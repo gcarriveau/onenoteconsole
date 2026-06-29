@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "onenoteconsole", "onenoteconsole.csproj", "{E6B66F05-C762-4BE3-A261-DDF70F071F8D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E6B66F05-C762-4BE3-A261-DDF70F071F8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6B66F05-C762-4BE3-A261-DDF70F071F8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6B66F05-C762-4BE3-A261-DDF70F071F8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6B66F05-C762-4BE3-A261-DDF70F071F8D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {23C9086B-1115-46A0-A438-EEFCE7CD55BC}
+	EndGlobalSection
+EndGlobal
